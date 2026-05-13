@@ -1,0 +1,11 @@
+Загружено: 30000 изображений
+Epoch 1 | loss: 0.694 | acc: 79.0%
+Test data:	Epoch 1 | loss: 0.250 | acc: 92.0%
+Epoch 2 | loss: 0.234 | acc: 93.0%
+Test data:	Epoch 2 | loss: 0.159 | acc: 94.8%
+Epoch 3 | loss: 0.176 | acc: 94.7%
+Test data:	Epoch 3 | loss: 0.102 | acc: 96.8%
+Epoch 4 | loss: 0.145 | acc: 95.5%
+Test data:	Epoch 4 | loss: 0.106 | acc: 96.4%
+Epoch 5 | loss: 0.126 | acc: 96.0%
+Test data:	Epoch 5 | loss: 0.101 | acc: 96.6%
